@@ -1,0 +1,6 @@
+{
+  "name": "G&G Auto Detailing",
+  "description": "High-fidelity showcase of G&G Auto Detailing with both desktop and mobile layouts based exactly on reference screens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
